@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Arnau Rodon Comas</title>
+<meta name="description" content="Projects by Arnau Rodon Comas: Worldview, market-state momentum and Weathervane.">
+<meta property="og:title" content="Projects · Arnau Rodon Comas">
+<meta property="og:description" content="Projects by Arnau Rodon Comas: Worldview, market-state momentum and Weathervane.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arnaurodondev.github.io/projects.html">
+<link rel="canonical" href="https://arnaurodondev.github.io/projects.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html">Arnau Rodon Comas</a>
+<nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="publications.html">Publications &amp; talks</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a></nav>
+<button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">Light / dark</button>
+</div></header>
+<main><div class="wrap">
+
+<h1>Projects</h1>
+<p class="muted">Research code and systems I built. Financial results are backtests unless stated otherwise.</p>
+<h2>Main projects</h2>
+<article class="entry" id="worldview">
+<h3>Worldview</h3>
+<div class="meta">Open-source financial AI platform: knowledge graph, vector search and cited answers</div>
+<p>I built Worldview to explore how an AI system can work with financial information that changes over time and comes from different kinds of sources.</p><p>Its event-driven services process news, filings and market data into a knowledge graph, text index and structured stores. The graph preserves provenance, temporal validity and conflicting evidence, so the system can track how information changes.</p><p>A tool-using agent combines graph traversal, text retrieval and structured lookups. A citation contract is designed to tie its claims to retrieved evidence; evaluation combines deterministic checks with an LLM judge calibrated against human labels.</p><p>Worldview was my bachelor's thesis and the basis for both EMNLP 2026 workshop papers. The hosted version was shut down in August 2026; the code is available under Apache 2.0.</p>
+<section class="project-flow" aria-label="How Worldview works"><h4>How Worldview works</h4><ol><li><strong>Sources</strong><span>News, filings and market data</span></li><li><strong>Organise</strong><span>Knowledge graph, text and structured data</span></li><li><strong>Retrieve</strong><span>Agent combines specialised tools</span></li><li><strong>Answer</strong><span>Claims linked to evidence</span></li></ol></section>
+<ul class="tags"><li>Python</li><li>TypeScript</li><li>Kafka</li><li>PostgreSQL</li><li>Kubernetes</li><li>Knowledge graphs</li><li>LLM agents</li><li>Retrieval</li></ul>
+<div class="linkrow"><a href="https://github.com/arnaurodondev/WorldView">Code</a><a href="publications.html#finnlp-2026">Paper</a></div>
+<details class="architecture-detail"><summary>View the detailed architecture</summary><figure><a href="img/worldview-architecture.png"><img src="img/worldview-architecture.png" alt="Worldview architecture: an NLP path and a structured data path feed a shared store that an agent queries through typed tools" width="1400" height="1193" loading="lazy"></a><figcaption>Worldview architecture: ingestion, storage and retrieval layers.</figcaption></figure></details>
+</article><article class="entry" id="momentum">
+<h3>Market-state momentum</h3>
+<div class="meta">Code for the SSRN working paper</div>
+<p>This project asks whether a momentum strategy can respond to changing market conditions. It uses a trailing market-index window to identify the market state, then switches between momentum and reversal when forming portfolios of recent winners and losers.</p><p>The research pipeline covers US equities from 1940 to 2024 and tests parameter choices, liquidity constraints and historical trading costs. The results are historical backtests, presented in an SSRN working paper.</p><p>The code and aggregate results are available; reproducing the analysis requires licensed CRSP data through WRDS, which is not included.</p>
+<section class="project-flow" aria-label="The market-state research process"><h4>The market-state research process</h4><ol><li><strong>Data</strong><span>US equities and market index</span></li><li><strong>Market state</strong><span>Trailing index window</span></li><li><strong>Portfolios</strong><span>Momentum or reversal</span></li><li><strong>Evaluate</strong><span>Costs, risk and sensitivity</span></li></ol></section>
+<ul class="tags"><li>Python</li><li>Asset pricing</li><li>Statistics</li></ul>
+<div class="linkrow"><a href="https://github.com/arnaurodondev/market-state-cross-sectional-momentum">Code</a><a href="publications.html#ssrn-2025">Paper</a></div>
+
+</article><article class="entry" id="weathervane">
+<h3>Weathervane</h3>
+<div class="meta">Systematic equity research and backtesting framework</div>
+<p>I built Weathervane to research a market-adaptive equity momentum strategy and make the path from a trading signal to a backtest easier to inspect.</p><p>The configuration-driven engine supports regime switching, portfolio formation, transaction costs and trade-level audit output. Its research process uses walk-forward evaluation, hold-out periods and no-lookahead controls to reduce the risk of overfitting.</p><p>The strategy was a top-five finalist at the 2026 Southeastern Hedge Fund Competition, where I presented it in Atlanta. Results are historical backtests; it was never traded with real money. Reproducing the backtest requires licensed CRSP data.</p>
+<section class="project-flow" aria-label="The Weathervane research process"><h4>The Weathervane research process</h4><ol><li><strong>Inputs</strong><span>Historical market data</span></li><li><strong>Regime</strong><span>Identify market conditions</span></li><li><strong>Strategy</strong><span>Form and rebalance portfolios</span></li><li><strong>Review</strong><span>Costs and trade-level audit</span></li></ol><p>Walk-forward evaluation and hold-out periods help assess the strategy on unseen data.</p></section>
+<ul class="tags"><li>Python</li><li>Backtesting</li><li>Walk-forward testing</li><li>Quantitative finance</li></ul>
+<div class="linkrow"><a href="https://github.com/arnaurodondev/weathervane-strategy">Code</a><a href="publications.html#atlanta-2026">Competition</a></div>
+
+</article>
+<h2>Earlier work</h2>
+<article class="entry"><h3>Passive Indexing: An Option for Retirement Pensions</h3><p class="small">High-school research project: a quantitative look at index tracking as a way to invest for retirement. Second place, UB-Santander award, 2022.</p></article>
+
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>© 2026 Arnau Rodon Comas. Last updated December 2026.</p>
+</div></footer>
+<script src="theme.js" defer></script>
+</body>
+</html>

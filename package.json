@@ -1,0 +1,11 @@
+{
+  "name": "arnaurodondev.github.io",
+  "private": true,
+  "type": "module",
+  "description": "Personal website. Zero-dependency static build into docs/.",
+  "scripts": {
+    "build": "node build.mjs",
+    "release": "node build.mjs --release",
+    "serve": "python3 -m http.server 8000 --directory docs"
+  }
+}
